@@ -1,1 +1,2 @@
-sidebar?
+* [CHECK THIS OUT](https://docs.github.com/en/communities/documenting-your-project-with-wikis/creating-a-footer-or-sidebar-for-your-wiki)
+* [AND THIS ONE TOO](https://www.markdownguide.org/cheat-sheet/)
